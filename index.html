@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>💖 Mimou</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<div class="hearts"></div>
+
+<!-- Screen 1 -->
+<div class="screen active" id="s1">
+  <h1> Mimou 💫</h1>
+  <p>
+    I made this just for you…<br>
+    <span>Because you mean more than words ya sakhta 💕</span>
+  </p>
+  <button onclick="start()">Start 💖</button>
+</div>
+
+<!-- Screen 2 -->
+<div class="screen" id="s2">
+  <h2>Catch the heart ❤️</h2>
+  <p>Each click = one beautiful month together ✨</p>
+  <div id="heart">❤️</div>
+  <p id="count">0 / 3</p>
+</div>
+
+<!-- Screen 3 -->
+<div class="screen" id="s3">
+  <h2>Amira 💖</h2>
+  <p>
+    In just 5 months, you became my favorite person…<br>
+    Et j’aimerais rendre ce moment spécial 💌
+  </p>
+
+  <h1 class="big">Will you be my Valentine? 🌹</h1>
+
+  <div class="buttons">
+    <button class="yes" onclick="finalYes()">Yes 💖</button>
+    <button class="maybe" onmouseover="this.textContent='Yes 💕'">
+      I’m thinking 🤭
+    </button>
+  </div>
+
+  <p id="final"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
